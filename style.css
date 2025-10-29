@@ -1,0 +1,145 @@
+/* === Futuristic Theme === */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  background: #0a001a;
+  overflow-x: hidden;
+}
+
+/* Animated Background */
+.neon-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #230046, #000);
+  z-index: -1;
+  animation: pulse 6s infinite alternate;
+}
+
+@keyframes pulse {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #6b00b6;
+}
+
+header h1 {
+  font-size: 3em;
+  color: #b85cff;
+  text-shadow: 0 0 20px #d66bff;
+}
+
+/* Navigation */
+nav {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #c46bff;
+  text-shadow: 0 0 10px #a54fff;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Menu */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.menu-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #6b00b6;
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.4s;
+  box-shadow: 0 0 10px rgba(136, 0, 255, 0.4);
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(198, 80, 255, 0.6);
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.menu-item h3 {
+  color: #e6b3ff;
+  font-size: 1.3em;
+}
+
+/* Order Section */
+#cart {
+  margin: 20px auto;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #6b00b6;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+}
+
+#checkout {
+  background: linear-gradient(90deg, #7b00ff, #ff00c3);
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#checkout:hover {
+  background: linear-gradient(90deg, #ff00c3, #7b00ff);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.9em;
+  background: rgba(255, 255, 255, 0.05);
+  border-top: 1px solid #6b00b6;
+}
+
